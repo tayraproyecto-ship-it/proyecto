@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Rajdhani:wght@500&display=swap" rel="stylesheet">
+
+  <title>Inicio | HUANCAYO VITAL</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+  <img src="cocharcas.png" alt="Logo Universidad" class="logo-img">
+
+  <div class="logo">HUANCAYO VITAL</div>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="sobre-nosotas.html">Sobre Nosotras</a> 
+    <a href="plantas.html">Plantas</a>
+  </nav>
+
+</header>
+
+
+
+<section class="plantas-container">
+
+  <!-- CATEGORIAS -->
+
+  <div class="categorias">
+
+    <h2>Categorías</h2>
+
+    <div class="categoria">🌿 Medicinales</div>
+    <div class="categoria">🌵 Cactus</div>
+    <div class="categoria">🌷 Ornamentales</div>
+    <div class="categoria">🍃 Interior</div>
+
+  </div>
+
+  <!-- PLANTAS -->
+
+  <div class="plantas">
+
+    <input type="text" class="buscador" placeholder="Buscar planta...">
+
+    <div class="cards">
+
+      <div class="card"
+      onclick="mostrarInfo(
+      'Cactus',
+      'Planta resistente al calor y de poco riego.',
+      'https://images.unsplash.com/photo-1459411552884-841db9b3cc2a'
+      )">
+
+        <img src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a">
+
+        <h3>🌵 Cactus</h3>
+
+      </div>
+
+      <div class="card"
+      onclick="mostrarInfo(
+      'Helecho',
+      'Planta de interior que necesita humedad.',
+      'https://images.unsplash.com/photo-1501004318641-b39e6451bec6'
+      )">
+
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+
+        <h3>🌿 Helecho</h3>
+
+      </div>
+
+      <div class="card"
+      onclick="mostrarInfo(
+      'Rosa',
+      'Planta ornamental con flores hermosas.',
+      'https://images.unsplash.com/photo-1496062031456-07b8f162a322'
+      )">
+
+        <img src="https://images.unsplash.com/photo-1496062031456-07b8f162a322">
+
+        <h3>🌷 Rosa</h3>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- INFORMACION -->
+
+  <div class="info">
+
+    <h2 id="titulo-info">Seleccione una planta</h2>
+
+    <p id="texto-info">
+      Aquí aparecerá la información de la planta.
+    </p>
+
+    <img id="img-info"
+    src="https://via.placeholder.com/300">
+
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Colegio Nuestra Señora de Cocharcas | HUANCAYO VITAL</p>
+</footer>
+
+<script>
+
+function mostrarInfo(nombre, descripcion, imagen){
+
+  document.getElementById("titulo-info").innerText = nombre;
+
+  document.getElementById("texto-info").innerText = descripcion;
+
+  document.getElementById("img-info").src = imagen;
+}
+
+</script>
+
+</body>
+</html>
